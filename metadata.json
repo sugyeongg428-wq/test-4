@@ -1,0 +1,6 @@
+{
+  "name": "AI 자기소개서 빌더",
+  "description": "사용자별 주요 경력, 직무 역량, 강점 가치관 및 핵심 키워드를 기반으로 최적화된 취업 자소서, 링크드인 비즈니스 프로필, SNS용 소개글, 1분 스피치 피치를 작성하는 AI 솔루션입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
